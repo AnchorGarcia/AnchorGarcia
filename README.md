@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi everyone, I'm AnchorGarcia 📚
 
-<!--
-**AnchorGarcia/AnchorGarcia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher who loves home labs and blogging
 
-Here are some ideas to get you started:
+- 📍 Around Dhaka
+- 📚 Learning C++ and Rust
+- 🧪 Exploring developer tooling
+- 💬 Ask me about APIs
+- 🗣️ German & Arabic speaker
+- 🌱 Learning Thai and Serbian
+- 🔭 Currently building a browser extension
+- `SQL & PostgreSQL`
+- `Go & Docker`
+- `Ruby`
+- `Elixir`
+- `C#`
+- Speaks Estonian, Latvian & a bit of Hebrew
+- CSS
+- CLI design
+- distributed systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+_Always happy to talk shop._
